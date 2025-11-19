@@ -1,0 +1,22 @@
+# Meditab Frontend Assignment
+
+This project implements the provided Figma design using HTML, CSS, and JavaScript.
+
+## Features
+
+- Sticky middle section with 3 animated slides
+- Scroll-based slide transitions on desktop
+- Touch-based transitions on mobile
+- Fully responsive layout (desktop, tablet, mobile)
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open `index.html` in any modern browser.
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- (Optional) GSAP for animations
